@@ -1,0 +1,5 @@
+/home/farissara/pico/w2/build/_deps/picotool/picotool
+/home/farissara/pico/w2/build/_deps/picotool/picotoolTargets.cmake
+/home/farissara/pico/w2/build/_deps/picotool/picotoolTargets-release.cmake
+/home/farissara/pico/w2/build/_deps/picotool/picotoolConfig.cmake
+/home/farissara/pico/w2/build/_deps/picotool/picotoolConfigVersion.cmake
