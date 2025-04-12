@@ -15,8 +15,6 @@ This project implements a custom binary communication protocol for the Raspberry
 - [Code Snippets and Explanations](#code-snippets-and-explanations)
 - [Output](#output)
 - [Conclusion](#conclusion)
-- [Testing Methodology](#testing-methodology)
-- [Design Choices and Rationale](#design-choices-and-rationale)
 
 ---
 
