@@ -1,6 +1,6 @@
-cmake_minimum_required(VERSION 3.13)
+cmake_minimum_required(VERSION 3.12)
 
-include(/home/farissara/pico/pico-sdk/external/pico_sdk_import.cmake)
+include(pico_sdk_import.cmake)
 
 project(communicationn C CXX ASM)
 

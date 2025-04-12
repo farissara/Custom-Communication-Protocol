@@ -3,9 +3,8 @@
 
 #include <stdint.h>
 
-#define MAX_PACKET_SIZE 256   // Increased to 256 bytes
+#define MAX_PACKET_SIZE 255   // Increased to 255 bytes
 #define HEADER_BYTE 0xAA
-#define ACK_BYTE 0xBB         // Acknowledgment packet header
 
 typedef struct {
     uint8_t header;                   // HEADER_BYTE or ACK_BYTE
@@ -31,5 +30,6 @@ void protocol_disconnect(int connectionHandle);
 
 // Cleans up the protocol module (resets internal state)
 void protocol_cleanup(void);
+
 
 #endif
